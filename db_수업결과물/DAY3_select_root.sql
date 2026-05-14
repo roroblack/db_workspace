@@ -1,0 +1,9 @@
+ALTER DATABASE mydb
+CHARACTER SET utf8mb4
+COLLATE utf8mb4_bin;
+
+ALTER DATABASE homeworkdb
+CHARACTER SET utf8mb4
+COLLATE utf8mb4_bin;
+
+SET sql_mode = 'ANSI_QUOTES'; -- ROOT 계정에서
